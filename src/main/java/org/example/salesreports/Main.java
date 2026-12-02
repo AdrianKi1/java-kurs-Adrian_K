@@ -31,7 +31,7 @@ public class Main {
         System.out.println(report.availableSorted());
 
         System.out.println("\nNajdroższy produkt:");
-        System.out.println(report.mostExpenisve());
+        System.out.println(report.mostExpensive());
 
         System.out.println("\nLiczba produktów w kategoriach:");
         System.out.println(report.countByCategory());
@@ -40,7 +40,7 @@ public class Main {
         System.out.println(report.revenueByCustomer());
 
         System.out.println("\nStatystyki stanów magazynowych:");
-        System.out.println(report.stockStatics());
+        System.out.println(report.stockStatistics());
 
         System.out.println("\nRaport tekstowy:");
         System.out.println(report.textReport());
