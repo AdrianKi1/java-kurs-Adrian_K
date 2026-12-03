@@ -1,0 +1,68 @@
+{
+  "generatedAt" : "2026-12-03",
+  "rowsRead" : 30,
+  "rowsSkipped" : 4,
+  "totalRevenue" : 24744.00,
+  "topProducts" : [ {
+    "date" : "2026-01-10",
+    "productId" : 100,
+    "productName" : "Laptop",
+    "category" : "ELEKTRONIKA",
+    "quantity" : 1,
+    "unitPrice" : 3500.00
+  }, {
+    "date" : "2026-01-12",
+    "productId" : 105,
+    "productName" : "Laptop",
+    "category" : "ELEKTRONIKA",
+    "quantity" : 1,
+    "unitPrice" : 3500.00
+  }, {
+    "date" : "2026-01-11",
+    "productId" : 110,
+    "productName" : "Laptop",
+    "category" : "ELEKTRONIKA",
+    "quantity" : 1,
+    "unitPrice" : 3500.00
+  }, {
+    "date" : "2026-01-10",
+    "productId" : 115,
+    "productName" : "Laptop",
+    "category" : "ELEKTRONIKA",
+    "quantity" : 1,
+    "unitPrice" : 3500.00
+  }, {
+    "date" : "2026-01-12",
+    "productId" : 120,
+    "productName" : "Laptop",
+    "category" : "ELEKTRONIKA",
+    "quantity" : 1,
+    "unitPrice" : 3500.00
+  } ],
+  "categories" : [ {
+    "category" : "ELEKTRONIKA",
+    "itemCount" : 6,
+    "revenue" : 21000.00,
+    "averagePrice" : 3500.00
+  }, {
+    "category" : "SPORT",
+    "itemCount" : 30,
+    "revenue" : 1800.00,
+    "averagePrice" : 60.00
+  }, {
+    "category" : "AKCESORIA",
+    "itemCount" : 12,
+    "revenue" : 1200.00,
+    "averagePrice" : 100.00
+  }, {
+    "category" : "DOM",
+    "itemCount" : 24,
+    "revenue" : 600.00,
+    "averagePrice" : 25.00
+  }, {
+    "category" : "SPOŻYWCZE",
+    "itemCount" : 18,
+    "revenue" : 144.00,
+    "averagePrice" : 8.00
+  } ]
+}
