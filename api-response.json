@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "meta": { "requestId": "abc-123", "durationMs": 42 },
+  "data": { "sales":
+      [{
+
+        "date": "2026-12-01",
+        "productId": 1,
+        "productName": "Laptop",
+        "category": "Elektronika",
+        "quantity": 2,
+        "unitPrice": 3500.00},
+      {
+
+        "date": "2026-12-02",
+        "productId": 2,
+        "productName": "Mysz",
+        "category": "Akcesoria",
+        "quantity": 5,
+        "unitPrice": 50.00},
+      {
+
+        "date": "2026-12-03",
+        "productId": 3,
+        "productName": "Klawiatura",
+        "category": "Akcesoria",
+        "quantity": 3,
+        "unitPrice": 120.00
+      }]
+  }
+}
