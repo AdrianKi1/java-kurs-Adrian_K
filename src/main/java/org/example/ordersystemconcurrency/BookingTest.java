@@ -96,5 +96,21 @@ public class BookingTest {
         }
 
         processor.shutdown();
+
+        System.out.println("\n===== TEST KOLEJKI ZAMÓWIEŃ =====");
+
+        OrderQueueProcessor queueProcessor = new OrderQueueProcessor();
+
+        queueProcessor.startsProcessing();
+
+        System.out.println("Zamówienia przetworzone: " + queueProcessor.getProcessedCount());
+        System.out.println("Zamówienia odrzucone: " + queueProcessor.getRejectedCount());
+
+        System.out.println("Zamówienia według klientów: " + queueProcessor.getCustomerOrders());
+
+        System.out.println("Suma zamówień klientów: " + queueProcessor.getTotalCustomerOrders());
+
+        System.out.println("Łączna liczba zamówień: " + (queueProcessor.getProcessedCount() +
+                queueProcessor.getRejectedCount()));
     }
 }
