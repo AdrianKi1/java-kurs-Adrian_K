@@ -39,6 +39,22 @@ public class BookingTest {
             System.out.println("Udane rezerwacje: " + succesfulReservations.get());
             System.out.println("Zajęte miejsca: " + bookingSystem.reservations().size());
             System.out.println("Wolne miejsca: " + bookingSystem.availableCount());
+
+            if (succesfulReservations.get() != 5) {
+                throw new AssertionError("Błąd! Powinno być dokładnie 5 udanych rezerwacji.");
+            }
+
+            if (bookingSystem.reservations().size() != 5) {
+                throw new AssertionError("Błąd! Powinno być dokładnie 5 zajętych miejsc.");
+            }
+
+            if (bookingSystem.reservations().values().stream()
+                    .anyMatch(owner -> owner == null || owner.isBlank())) {
+                throw new AssertionError("Błąd! Każde zajęte miejsce musi mieć właściciela.");
+
+            }
+
+            System.out.println("Wynik poprawny: wszystkie 5 miejsc ma właściciela.");
         }
 
         BookingSystem bookingSystem = new BookingSystem();
