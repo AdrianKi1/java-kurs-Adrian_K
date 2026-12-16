@@ -2,6 +2,7 @@ package org.example.javatimeapi;
 
 import java.time.*;
 import java.time.format.DateTimeFormatter;
+import java.time.temporal.TemporalAdjuster;
 import java.time.temporal.TemporalAdjusters;
 import java.util.List;
 import java.util.Locale;
@@ -33,7 +34,8 @@ public class DateTimeService {
 
     public long businessDayBetween(LocalDate from, LocalDate to) {
         return from.datesUntil(to.plusDays(1))
-                .filter(date -> date.getDayOfWeek() != DayOfWeek.SUNDAY).count();
+                .filter(date -> date.getDayOfWeek() != DayOfWeek.SATURDAY
+                        && date.getDayOfWeek() != DayOfWeek.SUNDAY).count();
     }
 
     public ZonedDateTime convertTimezone(ZonedDateTime dt, String targetZone) {
@@ -69,8 +71,13 @@ public class DateTimeService {
 
     public LocalDate nthWeekdayOfMonth(YearMonth month, DayOfWeek day, int n) {
         LocalDate firstDay = month.atDay(1);
+        LocalDate result = firstDay.with(TemporalAdjusters.dayOfWeekInMonth(n, day));
 
-        return firstDay.with(TemporalAdjusters.dayOfWeekInMonth(n, day));
+        if (!YearMonth.from(result).equals(month)) {
+            throw new IllegalArgumentException("Podany dzień tygodnia nie występuje tyle razy w tym miesiącu.");
+        }
+
+        return result;
     }
 
     public String howLong(LocalDateTime from, LocalDateTime to) {

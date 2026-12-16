@@ -79,5 +79,12 @@ public class Main {
         System.out.println("Od: " + startDate);
         System.out.println("Do: " + endDate);
         System.out.println("Różnica: " + service.howLong(startDate, endDate));
+
+        try {
+            service.nthWeekdayOfMonth(YearMonth.of(2026, 2), DayOfWeek.MONDAY, 5);
+            throw new AssertionError("Metoda powinna zgłosić wyjątek!");
+        } catch (IllegalArgumentException e) {
+            System.out.println("Wynik poprawny: nieprawidłowy dzień tygodnia został odrzucony.");
+        }
     }
 }
